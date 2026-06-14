@@ -1,4 +1,5 @@
 from pydantic import BaseModel
+from datetime import datetime
 
 
 class IncidentCreate(BaseModel):
@@ -12,6 +13,7 @@ class IncidentResponse(BaseModel):
     id: int
     title: str
     severity: str
+    created_at: datetime
 
     class Config:
         from_attributes = True
