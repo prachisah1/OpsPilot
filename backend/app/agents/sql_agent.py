@@ -29,11 +29,16 @@ incidents(
     created_at
 )
 
-Return ONLY executable PostgreSQL SQL.
+IMPORTANT:
 
-Do not use markdown.
-Do not use ```sql.
-Do not provide explanations.
+severity values are stored as:
+HIGH
+MEDIUM
+LOW
+
+When comparing text values, always use case-insensitive comparison with UPPER().
+
+Return ONLY executable PostgreSQL SQL.
 
 Question:
 
