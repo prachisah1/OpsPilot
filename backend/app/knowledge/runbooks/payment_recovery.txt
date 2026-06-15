@@ -1,0 +1,16 @@
+Payment Gateway Recovery Runbook
+
+Step 1:
+Verify payment service health.
+
+Step 2:
+Check database connectivity.
+
+Step 3:
+Restart payment workers.
+
+Step 4:
+Validate transaction queues.
+
+Step 5:
+Notify stakeholders.

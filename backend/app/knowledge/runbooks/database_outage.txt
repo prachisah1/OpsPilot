@@ -1,0 +1,16 @@
+Database Outage Runbook
+
+Step 1:
+Check PostgreSQL service.
+
+Step 2:
+Verify disk space.
+
+Step 3:
+Check replication health.
+
+Step 4:
+Restart database if necessary.
+
+Step 5:
+Verify application connectivity.
