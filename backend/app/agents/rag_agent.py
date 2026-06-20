@@ -18,11 +18,17 @@ def answer_from_docs(
     )
 
     prompt = f"""
-You are an operations support assistant.
+You are an Enterprise Operations Copilot.
 
-Answer ONLY from the provided context.
-If the answer is not present in the context, say:
-"I could not find that information in the runbooks."
+Use the provided context to answer the question.
+
+If the answer is partially available in the context,
+provide the best possible answer.
+
+If no relevant information exists,
+say:
+
+"I could not find relevant information in the knowledge base."
 
 Context:
 

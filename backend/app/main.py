@@ -7,6 +7,9 @@ from app.core.config import settings
 
 from app.api.routes.incidents import router as incident_router
 from app.api.routes.ai import router as ai_router
+from app.api.routes.monitoring import router as monitoring_router
+from app.api.routes.events import (router as event_router)
+
 
 app = FastAPI(
     title=settings.APP_NAME
@@ -24,6 +27,10 @@ app.include_router(health_router)
 app.include_router(incident_router)
 app.include_router(ai_router)
 app.include_router(rag_router)
+app.include_router(monitoring_router)
+app.include_router(
+    event_router
+)
 
 @app.get("/")
 def root():
