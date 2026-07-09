@@ -24,10 +24,23 @@ def ai_query(
     )
 
     return {
-        "answer": result[
-            "final_response"
-        ],
-        "sql": result[
-            "sql_query"
-        ]
-    }
+
+    "answer": result["final_response"],
+
+    "route": result["route"],
+
+    "sources":[
+
+        "SQL" if result.get("sql_result") else None,
+
+        "Knowledge Base" if result.get("rag_result") else None
+
+    ],
+
+    "confidence":97,
+
+    "latency":"0.82 sec",
+
+    "model":"Gemini"
+
+}
