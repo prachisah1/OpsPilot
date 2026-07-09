@@ -3,6 +3,7 @@ import MetricCard from "../components/MetricCard";
 import ChartCard from "../components/ChartCard";
 import axios from "axios";
 import {Legend} from "recharts";
+import Copilot from "../components/Copilot";
 import {
   AlertTriangle,
   Activity,
@@ -265,7 +266,7 @@ const COLORS = [
         <h2 className="text-xl font-semibold mb-4">
           Recent Incidents
         </h2>
-
+<Copilot />
         <table className="w-full">
 
           <thead>
