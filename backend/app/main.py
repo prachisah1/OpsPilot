@@ -10,6 +10,7 @@ from app.api.routes.ai import router as ai_router
 from app.api.routes.monitoring import router as monitoring_router
 from app.api.routes.events import (router as event_router)
 from app.api.routes.analytics import (router as analytics_router)
+from app.websocket.routes import router as websocket_router
 
 app = FastAPI(
     title=settings.APP_NAME
@@ -30,7 +31,7 @@ app.include_router(rag_router)
 app.include_router(monitoring_router)
 app.include_router(event_router)
 app.include_router(analytics_router)
-
+app.include_router(websocket_router)
 @app.get("/")
 def root():
 

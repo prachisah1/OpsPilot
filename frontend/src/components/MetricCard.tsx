@@ -1,3 +1,5 @@
+import CountUp from "react-countup";
+
 type Props = {
   title: string;
   value: number;
@@ -21,9 +23,12 @@ export default function MetricCard({
       <div className="flex justify-between">
         <div>
           <p className="text-slate-400">{title}</p>
-          <h2 className="text-3xl font-bold mt-2">
-            {value}
-          </h2>
+<h2 className="text-3xl font-bold mt-2">
+  <CountUp
+    end={value}
+    duration={1}
+  />
+</h2>
         </div>
 
         {icon}

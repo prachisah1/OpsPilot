@@ -2,9 +2,11 @@ from app.agents.monitoring_agent import analyze_incident
 from app.agents.recovery_agent import get_recovery_steps
 from app.db.database import SessionLocal
 from app.services.incident_event_service import create_event
+import json
+from app.websocket.manager import manager
 
 
-def process_incident(
+async def process_incident(
     message: str
 ):
 
@@ -54,6 +56,22 @@ def process_incident(
             category=category,
             reason=reason
         )
+        payload = {
+
+        "type": "NEW_INCIDENT",
+
+        "message": message,
+
+        "severity": severity,
+
+        "category": category,
+
+        "reason": reason
+
+    }
+        await manager.broadcast(
+        json.dumps(payload)
+    )
 
     finally:
 
